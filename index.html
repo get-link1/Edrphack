@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDRP HACKS</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            color: white;
+
+            background: url("https://i.postimg.cc/qq0GRBkX/433784053-7478917432206539-7201485588816483118-n.jpg") no-repeat;
+            background-size: cover;
+            background-position: 0 center;
+            animation: slideBg 30s ease-in-out infinite alternate;
+        }
+
+        /* მარცხნიდან მარჯვნივ და უკან დაბრუნება */
+        @keyframes slideBg {
+            0% { background-position: left center; }
+            100% { background-position: right center; }
+        }
+
+        h1 {
+            font-size: 40px;
+            text-shadow: 0 0 10px #ff0099, 0 0 20px #ff0099, 0 0 30px #ff0099;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+            z-index: 2;
+        }
+
+        @keyframes pulse {
+            0%, 100% { text-shadow: 0 0 10px #ff0099, 0 0 20px #ff0099; }
+            50% { text-shadow: 0 0 20px #ff33aa, 0 0 40px #ff33aa; }
+        }
+
+        img {
+            max-width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+            animation: float 3s ease-in-out infinite;
+            z-index: 2;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 25px;
+            background: linear-gradient(45deg, #ff0099, #6600ff);
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-size: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #ff0099, 0 0 20px #6600ff;
+            transition: all 0.3s ease;
+            animation: glow 2s infinite alternate;
+            z-index: 2;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff0099, 0 0 20px #6600ff; }
+            to { box-shadow: 0 0 20px #ff66cc, 0 0 40px #9933ff; }
+        }
+
+        a:hover {
+            transform: scale(1.05);
+            background: linear-gradient(45deg, #ff33aa, #9933ff);
+        }
+
+        /* შავი გამჭვირვალე ფენა */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>EDRP Launcher Hacks</h1>
+    <img src="https://yt3.googleusercontent.com/vahsf4h6MWW3cctuQaedqbKgH1kshUUfH-hOVROa1U-CqMkaemRleTYfykIKIs2kGPixbR77_w=s160-c-k-c0x00ffffff-no-rj" alt="GTA SAMP">
+    <a href="https://www.dropbox.com/scl/fi/4t05kb5iskn2pbrvaigz5/Samp-Hacks.rar?rlkey=af0c2uguz2lwcjcg0cuux20zh&st=57p4622p&dl=1">ჩამოტვირთე ჩეთები</a>
+</body>
+</html>
